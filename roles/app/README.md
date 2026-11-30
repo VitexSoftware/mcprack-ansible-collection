@@ -41,6 +41,9 @@ The most commonly overridden:
 | `mcprack_db_type` | `pgsql` | dbconfig-common database backend |
 | `mcprack_admin_users` | `[]` | local admin usernames to create |
 | `mcprack_catalog_servers` | `[]` | catalog entries to register |
+| `mcprack_recommended_llm_base_url` / `_model` | `""` | LLM advertised to users (Cline CLI, web chat); both needed, e.g. `http://10.11.182.105:8080/v1` |
+| `mcprack_recommended_llm_context_window` / `_api_key` | `""` | optional; the key is handed to every user (vault it) |
+| `mcprack_chat_enabled` | `true` | web chat `/chat`; per-user permission in Admin → Users |
 
 Secrets (`mcprack_db_password`, `mcprack_ldap_bind_password`,
 `mcprack_bw_*`) are intentionally left empty by default — supply them via a

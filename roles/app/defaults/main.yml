@@ -83,6 +83,18 @@ mcprack_demo_mode: false
 # see debian/README.Debian in the mcprack repo before flipping this on.
 mcprack_strict_server_permissions: false
 
+# Recommended agent + LLM (Cline CLI / mcprack-sync-cline, web chat /chat).
+# Empty base URL or model = no LLM advertised, no chat. The API key is handed
+# to every user with config:read - only a key meant for all users (vault it).
+mcprack_recommended_agent: "cline"
+mcprack_recommended_llm_base_url: ""
+mcprack_recommended_llm_model: ""
+mcprack_recommended_llm_provider: "openai-compatible"
+mcprack_recommended_llm_context_window: ""
+mcprack_recommended_llm_api_key: ""
+# Web chat; per-user permission is Admin -> Users -> "May use the chat".
+mcprack_chat_enabled: true
+
 # --- Local admin accounts ----------------------------------------------------
 # Usernames to create as local mcprack admins (see tasks/admins.yml).
 # Passwords are auto-generated and cached in
